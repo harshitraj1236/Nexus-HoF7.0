@@ -1,0 +1,33 @@
+@import './fonts.css';
+@import './tailwind.css';
+@import './theme.css';
+
+.eth-container {
+  perspective: 1200px;
+}
+
+.eth-img {
+  width: 320px;
+  height: auto;
+  animation: rotateEth 6s linear infinite;
+  transform-style: preserve-3d;
+}
+
+/* 🔥 DIAGONAL 3D ROTATION */
+@keyframes rotateEth {
+  0% {
+    transform: rotateX(0deg) rotateY(0deg);
+  }
+  25% {
+    transform: rotateX(15deg) rotateY(90deg);
+  }
+  50% {
+    transform: rotateX(0deg) rotateY(180deg);
+  }
+  75% {
+    transform: rotateX(-15deg) rotateY(270deg);
+  }
+  100% {
+    transform: rotateX(0deg) rotateY(360deg);
+  }
+}

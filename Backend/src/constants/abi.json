@@ -1,0 +1,12 @@
+[
+  "function jobs(uint256 jobId) view returns (address client, address freelancer, address arbiter, address referralWallet, string title, string metadataCid, uint256 totalBudget, uint256 amountReleased, uint64 deadline, uint64 disputeOpenedAt, uint8 milestoneCount, uint8 currentMilestone, uint8 disputedMilestone, uint8 status, bool exists)",
+  "event JobPosted(uint256 indexed jobId, address indexed client, address indexed arbiter, string title, string metadataCid, uint256 totalBudget, uint256 deadline)",
+  "event JobStarted(uint256 indexed jobId, address indexed freelancer)",
+  "event WorkSubmitted(uint256 indexed jobId)",
+  "event MilestoneApproved(uint256 indexed jobId, uint8 indexed milestoneIndex, uint256 payout)",
+  "event RevisionRequested(uint256 indexed jobId, uint8 indexed milestoneIndex, string reason)",
+  "event DisputeRaised(uint256 indexed jobId, uint8 indexed milestoneIndex, address indexed raisedBy)",
+  "event DisputeResolved(uint256 indexed jobId, bool freelancerWon, uint256 amountMoved)",
+  "event JobCompleted(uint256 indexed jobId, address indexed freelancer, uint256 payout)",
+  "event ReviewLeft(address indexed reviewee, uint256 newReputationScore)"
+]

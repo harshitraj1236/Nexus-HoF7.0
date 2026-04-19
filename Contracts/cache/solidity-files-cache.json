@@ -1,0 +1,80 @@
+{
+  "_format": "hh-sol-cache-2",
+  "files": {
+    "/Users/harshitraj/Nexus/Contracts/contracts/NexusEscrow.sol": {
+      "lastModificationDate": 1776587356664,
+      "contentHash": "d2976dfd8a8937758c35cbb59daa36e9",
+      "sourceName": "contracts/NexusEscrow.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "viaIR": true,
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "INexusReputationSBT",
+        "NexusEscrow"
+      ]
+    },
+    "/Users/harshitraj/Nexus/Contracts/contracts/NexusReputationSBT.sol": {
+      "lastModificationDate": 1776587323994,
+      "contentHash": "c7b48fccbb8eab5d60ac2cacbd243ef9",
+      "sourceName": "contracts/NexusReputationSBT.sol",
+      "solcConfig": {
+        "version": "0.8.24",
+        "settings": {
+          "viaIR": true,
+          "optimizer": {
+            "enabled": true,
+            "runs": 200
+          },
+          "evmVersion": "paris",
+          "outputSelection": {
+            "*": {
+              "*": [
+                "abi",
+                "evm.bytecode",
+                "evm.deployedBytecode",
+                "evm.methodIdentifiers",
+                "metadata"
+              ],
+              "": [
+                "ast"
+              ]
+            }
+          }
+        }
+      },
+      "imports": [],
+      "versionPragmas": [
+        "^0.8.24"
+      ],
+      "artifacts": [
+        "NexusReputationSBT"
+      ]
+    }
+  }
+}
